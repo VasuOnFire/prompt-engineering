@@ -1,0 +1,19 @@
+COLLEGE INFORMATION
+
+The Computer Science and Engineering department provides education in the following courses:
+
+1. Programming
+2. Databases
+3. Artificial Intelligence
+4. Machine Learning
+5. Computer Networks
+
+Programming teaches students how to develop software and solve computational problems.
+
+Databases teaches students how to store, organize, manage, and retrieve data.
+
+Artificial Intelligence focuses on developing intelligent systems that can perform tasks requiring human intelligence.
+
+Machine Learning teaches computers to learn patterns from data and make predictions.
+
+Computer Networks teaches how computers and devices communicate and exchange information.

@@ -1,0 +1,63 @@
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+SECRET_IMAGE_VAULT.py
+VAULT/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv/
+**/.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+**/.DS_Store
+Thumbs.db
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+chroma_db/
+faiss_index/
+
+# Output directories
+output/
+outputs/
+*_output/
+generated_images/
+ai_video_output/
+experiment*_output/
+Secret_Image_Output/
+Universal_Image_Output/
+GATE_Agent_Data/
+GATE_PYQs/
+
+# Large files
+*.webm
+*.mp4
+*.avi
+*.mov
+General Aptitude ｜ Problem Solving ｜ All Branches ｜ GATE 2027 Quantitative Aptitude Preparation [UZvjMFk6jfY].webm
+
+# Logs
+*.log
+chat_history.json
+
+# Cache
+.cache/

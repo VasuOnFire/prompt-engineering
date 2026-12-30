@@ -1,0 +1,16 @@
+COURSE INFORMATION
+
+Programming:
+Programming is the process of creating instructions for computers. Students learn programming concepts, algorithms, variables, functions, and problem solving.
+
+Databases:
+A database is an organized collection of data. Students learn tables, records, SQL, database design, and data management.
+
+Artificial Intelligence:
+Artificial Intelligence is a field of computer science concerned with creating systems that can perform intelligent tasks.
+
+Machine Learning:
+Machine Learning is a branch of Artificial Intelligence where computers learn patterns from data and use those patterns to make predictions or decisions.
+
+Computer Networks:
+Computer Networks allow computers and other devices to communicate with each other. Students learn networking concepts, protocols, communication, and network devices.
